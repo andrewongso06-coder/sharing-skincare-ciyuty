@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Sharing session Ci Yuty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&amp;display=swap">
+<style>
+:root {
+  --ink: #2B2320;
+  --ink2: #3A302C;
+  --paper: #F7F1EC;
+  --paper2: #EFE5DC;
+  --card: #FBF7F3;
+  --rose: #A4553C;
+  --rose-l: #E8C9B8;
+  --rose-d: #E2A88E;
+  --muted: #6A5D57;
+  --muted-d: #CDBFB7;
+  --line: #E2D5CA;
+  --line-d: #4A3F3A;
+  --head: 'Cormorant Garamond', Georgia, serif;
+  --body: 'DM Sans', Arial, sans-serif;
+}
+
+body { font-family: var(--body); color: var(--ink); }
+
+section {
+  box-sizing: border-box;
+  padding: 128px 128px 160px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  display: flex;
+  flex-direction: column;
+  counter-increment: page;
+}
+
+h1 { font-family: var(--head); font-size: 120px; font-weight: 600; line-height: 1.0; letter-spacing: -1px; margin: 0; }
+h2 { font-family: var(--head); font-size: 72px; font-weight: 600; line-height: 1.05; margin: 0; }
+h3 { font-family: var(--head); font-size: 44px; font-weight: 700; line-height: 1.1; margin: 0; }
+p { font-size: 30px; line-height: 1.4; margin: 0; }
+
+.dark { background: var(--ink); color: var(--paper); }
+.blush { background: var(--rose-l); color: var(--ink); }
+
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; color: var(--rose); margin-bottom: 16px; }
+.dark .eyebrow { color: var(--rose-d); }
+.blush .eyebrow { color: var(--ink); }
+.lead { font-size: 30px; color: var(--muted); }
+.dark .lead { color: var(--muted-d); }
+.small { font-size: 24px; line-height: 1.45; color: var(--muted); }
+.dark .small { color: var(--muted-d); }
+.head { margin-bottom: 48px; }
+
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; justify-content: space-between; align-items: center; }
+.ft { font-size: 24px; color: var(--muted); }
+.dark .ft { color: var(--muted-d); }
+.blush .ft { color: #4A3B35; }
+.pn { font-size: 24px; font-weight: 600; color: var(--muted); }
+.pn::after { content: counter(page, decimal-leading-zero); }
+.dark .pn { color: var(--muted-d); }
+.blush .pn { color: #4A3B35; }
+
+.row { display: flex; gap: 32px; }
+.card { flex: 1; box-sizing: border-box; background: var(--card); border: 2px solid var(--line); border-radius: 24px; padding: 40px; display: flex; flex-direction: column; gap: 14px; }
+.card.deep { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.blush .card { background: #F3DED2; border-color: #F3DED2; }
+.dark .card { background: var(--ink2); border-color: var(--line-d); }
+.cb { font-size: 24px; line-height: 1.45; color: var(--muted); }
+.card.deep .cb, .dark .cb { color: var(--muted-d); }
+.blush .cb { color: #4A3B35; }
+.num { font-family: var(--head); font-size: 44px; font-weight: 700; color: var(--rose); line-height: 1; }
+.card.deep .num, .dark .num { color: var(--rose-d); }
+.tag { align-self: flex-start; font-size: 24px; font-weight: 600; padding: 6px 18px; border-radius: 40px; background: var(--paper2); color: var(--ink); }
+.tag.hot { background: var(--rose); color: var(--paper); }
+.card.deep .tag { background: var(--ink2); color: var(--paper); }
+.card.deep .tag.hot { background: var(--rose-d); color: var(--ink); }
+
+.say { font-family: var(--head); font-size: 44px; font-weight: 600; font-style: italic; line-height: 1.2; color: var(--rose); }
+.card.deep .say, .dark .say { color: var(--rose-d); }
+.big { font-family: var(--head); font-size: 96px; font-weight: 700; line-height: 1; }
+.big.r { color: var(--rose); }
+.dark .big.r { color: var(--rose-d); }
+.lbl { font-size: 24px; color: var(--muted); }
+.dark .lbl { color: var(--muted-d); }
+.meta { font-size: 24px; font-weight: 600; padding-top: 14px; border-top: 2px solid var(--line); margin-top: auto; }
+.card.deep .meta { border-top-color: var(--line-d); color: var(--rose-d); }
+
+.callout { margin-top: 36px; display: flex; gap: 24px; align-items: center; background: var(--paper2); border-radius: 24px; padding: 28px 40px; }
+.callout-ic { width: 44px; height: 44px; flex: none; color: var(--rose); }
+.callout-t { font-size: 30px; flex: 1; }
+.dark .callout { background: var(--ink2); }
+.dark .callout-ic { color: var(--rose-d); }
+
+.tbl { width: 100%; font-family: var(--body); font-size: 24px; color: var(--ink); }
+.tbl .hd { background: var(--ink); color: var(--paper); }
+.tbl .alt { background: var(--paper2); }
+
+.ladder { display: flex; gap: 20px; align-items: stretch; }
+.lstep { flex: 1; box-sizing: border-box; border-radius: 24px; padding: 36px; background: var(--card); border: 2px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
+.lstep.go { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.lstep.go .cb { color: var(--muted-d); }
+.lstep.go .num { color: var(--rose-d); }
+.arr { width: 44px; height: 22px; flex: none; align-self: center; background: var(--rose); }
+
+.checks { display: flex; flex-direction: column; gap: 0; }
+.ck { display: flex; gap: 20px; align-items: flex-start; padding: 18px 0; border-top: 2px solid var(--line); }
+.ckic { width: 36px; height: 36px; flex: none; color: var(--rose); margin-top: 2px; }
+.ckt { font-size: 28px; line-height: 1.35; flex: 1; }
+.ckw { font-size: 24px; color: var(--muted); width: 260px; flex: none; text-align: right; }
+
+.tl { display: flex; gap: 16px; }
+.tli { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.tbar { height: 10px; border-radius: 5px; background: var(--rose-l); }
+.tbar.on { background: var(--rose); }
+.tday { font-size: 24px; font-weight: 600; color: var(--rose); }
+.ttl { font-family: var(--head); font-size: 36px; font-weight: 700; line-height: 1.1; }
+.ttxt { font-size: 24px; line-height: 1.45; color: var(--muted); }
+
+.circles { display: flex; gap: 24px; align-items: stretch; }
+
+.ag { display: flex; flex-direction: column; }
+.agi { display: flex; align-items: baseline; gap: 48px; padding: 28px 0; border-top: 2px solid var(--line); }
+.agt { width: 520px; flex: none; }
+.agd { font-size: 30px; color: var(--muted); flex: 1; }
+
+.divider { justify-content: center; }
+.bignum { font-family: var(--head); font-size: 120px; font-weight: 700; line-height: 1; color: var(--rose-d); margin-bottom: 16px; }
+.cover { justify-content: space-between; }
+.drops { position: absolute; left: 1376px; top: 260px; width: 416px; height: 560px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+@keyframes fadein { from { opacity: 0; } }
+.rise { animation: rise 700ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 110ms); }
+.fadein { animation: fadein 900ms ease both; animation-delay: calc(var(--i, 0) * 110ms); }
+.fragment { opacity: 0; transform: translateY(16px); transition: opacity 450ms ease, transform 450ms ease; }
+.fragment.visible { opacity: 1; transform: none; }
+
+</style>
+<style>
+* { margin: 0; }
+html, body { height: 100%; }
+body { background: #1E1917; overflow: hidden; -webkit-font-smoothing: antialiased; }
+
+/* ---------- stage ---------- */
+.viewport { position: fixed; inset: 0; overflow: hidden; }
+.stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; transform: translate(-50%, -50%); }
+.stage > section {
+  position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden;
+  display: none; box-shadow: 0 30px 80px rgba(0,0,0,.35);
+}
+.stage > section.active { display: flex; }
+.stage > section.active.fwd { animation: slideFwd 560ms cubic-bezier(.2,.7,.2,1) both; }
+.stage > section.active.back { animation: slideBack 560ms cubic-bezier(.2,.7,.2,1) both; }
+@keyframes slideFwd { from { opacity: 0; transform: translateX(60px); } }
+@keyframes slideBack { from { opacity: 0; transform: translateX(-60px); } }
+.stage > section > aside { display: none; }
+
+/* custom elements from the Slides deck */
+.arr { width: 56px; height: 36px; flex: none; align-self: center; background: var(--rose);
+  clip-path: polygon(0 32%, 60% 32%, 60% 0, 100% 50%, 60% 100%, 60% 68%, 0 68%); }
+.callout-ic, .ckic { display: block; }
+
+/* tables */
+.tbl { border-collapse: separate; border-spacing: 0; border-radius: 16px; overflow: hidden; border: 2px solid var(--line); }
+.tbl th, .tbl td { padding: 10px 18px; text-align: left; vertical-align: top; line-height: 1.4; border-bottom: 2px solid var(--line); }
+.tbl tr:last-child td { border-bottom: none; }
+.tbl th { font-weight: 600; border-bottom: none; }
+.tbl tr:not(.hd) td { transition: background-color 200ms ease; }
+.tbl tr:not(.hd):hover td { background-color: rgba(164,85,60,.08); }
+section.active .tbl tr:not(.hd) { animation: fadein 520ms ease both; }
+section.active .tbl tr:nth-child(2) { animation-delay: 320ms; }
+section.active .tbl tr:nth-child(3) { animation-delay: 400ms; }
+section.active .tbl tr:nth-child(4) { animation-delay: 480ms; }
+section.active .tbl tr:nth-child(5) { animation-delay: 560ms; }
+section.active .tbl tr:nth-child(6) { animation-delay: 640ms; }
+section.active .tbl tr:nth-child(7) { animation-delay: 720ms; }
+section.active .tbl tr:nth-child(8) { animation-delay: 800ms; }
+
+/* cards lift */
+.card, .lstep { transition: transform 260ms ease, box-shadow 260ms ease; }
+.card:hover, .lstep:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(43,35,32,.12); }
+
+/* cover + closing bottles */
+section.active .drops { animation: fadein 900ms ease both, floaty 6s ease-in-out 1s infinite alternate; }
+@keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-18px); } }
+
+/* W3B bars */
+section.active [data-bar] { animation: grow 1100ms cubic-bezier(.2,.7,.2,1) 350ms both; transform-origin: left center; }
+@keyframes grow { from { transform: scaleX(0); } }
+
+/* checklist rows */
+.check-tbl tr:not(.hd) { cursor: pointer; }
+.check-tbl tr:not(.hd) td:first-child { font-weight: 600; color: var(--rose); }
+.check-tbl tr.done td { color: var(--muted); }
+.check-tbl tr.done td:nth-child(2) { text-decoration: line-through; text-decoration-color: var(--rose); }
+.check-tbl tr.done td:first-child { color: transparent; position: relative; }
+.check-tbl tr.done td:first-child::after { content: "✓"; position: absolute; left: 20px; top: 12px; color: var(--rose); font-size: 28px; }
+.ckprog { font-size: 24px; font-weight: 600; color: var(--rose); margin-top: 12px; }
+.ckbar { height: 10px; border-radius: 5px; background: var(--rose-l); margin-top: 10px; width: 520px; overflow: hidden; }
+.ckbar i { display: block; height: 100%; background: var(--rose); width: 0; transition: width 400ms ease; }
+
+/* ---------- simulator ---------- */
+.sim { display: flex; gap: 48px; align-items: stretch; }
+.sim-in { width: 760px; flex: none; display: flex; flex-direction: column; gap: 18px; }
+.ctrl-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.ctrl-l { font-size: 26px; }
+.ctrl-v { font-size: 28px; font-weight: 600; color: var(--rose); white-space: nowrap; }
+.sim input[type=range] { width: 100%; height: 36px; margin-top: 6px; accent-color: #A4553C; cursor: pointer; }
+.ctrl-s { font-size: 24px; color: var(--muted); }
+.sim-out { flex: 1; background: var(--card); border: 2px solid var(--line); border-radius: 24px; padding: 28px 36px; display: flex; flex-direction: column; gap: 10px; }
+.res { display: flex; justify-content: space-between; gap: 24px; font-size: 26px; padding: 6px 0; border-bottom: 2px solid var(--line); }
+.res b { font-weight: 600; white-space: nowrap; }
+.res.minus b { color: var(--muted); }
+.res-total { margin-top: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+.res-total .lbl { font-size: 26px; color: var(--ink); font-weight: 600; }
+.res-total .big { font-size: 72px; transition: color 300ms ease; }
+.res-total .big.neg { color: var(--rose); }
+.res-msg { font-size: 24px; color: var(--muted); }
+.flow { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.flow-row { display: flex; align-items: center; gap: 16px; font-size: 24px; color: var(--muted); }
+.flow-row span { width: 110px; flex: none; }
+.flow-bar { height: 22px; border-radius: 6px; transition: width 400ms cubic-bezier(.2,.7,.2,1); min-width: 4px; }
+.flow-bar.in { background: var(--ink); }
+.flow-bar.out { background: var(--rose); }
+.sim-reset { align-self: flex-start; font: 600 24px var(--body); color: var(--rose); background: var(--paper2); border: none; border-radius: 40px; padding: 10px 24px; cursor: pointer; }
+.sim-reset:hover { background: var(--rose-l); }
+
+/* ---------- chrome ---------- */
+.progress { position: fixed; left: 0; right: 0; top: 0; height: 4px; background: rgba(255,255,255,.08); z-index: 20; }
+.progress-fill { height: 100%; width: 0; background: #E2A88E; transition: width 400ms ease; }
+.controls {
+  position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 20;
+  display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-radius: 999px;
+  background: rgba(43,35,32,.82); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  color: #F7F1EC; font: 14px 'DM Sans', Arial, sans-serif; opacity: 0; transition: opacity 250ms ease;
+}
+.controls:hover, .controls:focus-within, body.show-ui .controls { opacity: 1; }
+.ctl { width: 38px; height: 38px; border-radius: 50%; border: none; background: transparent; color: inherit; cursor: pointer; display: grid; place-items: center; }
+.ctl:hover { background: rgba(255,255,255,.12); }
+.ctl.on { background: #A4553C; }
+.ctl svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ctl-info { display: flex; flex-direction: column; align-items: center; min-width: 150px; line-height: 1.2; }
+.ctl-section { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #E2A88E; }
+.ctl-count { font-size: 14px; font-variant-numeric: tabular-nums; }
+.ctl-sep { width: 1px; height: 22px; background: rgba(255,255,255,.2); margin: 0 4px; }
+
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(380px, 88vw); z-index: 30; background: #2B2320; color: #F7F1EC;
+  font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; box-shadow: -20px 0 60px rgba(0,0,0,.4);
+  animation: drawerIn 300ms cubic-bezier(.2,.7,.2,1) both; }
+.drawer[hidden] { display: none; }
+@keyframes drawerIn { from { transform: translateX(100%); } }
+.drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 18px 18px 10px 24px; }
+.drawer-head p { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #E2A88E; font-weight: 600; }
+.drawer-list { list-style: none; padding: 0 12px 24px; overflow-y: auto; }
+.drawer-list .grp { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #CDBFB7; padding: 16px 12px 6px; }
+.drawer-list button { width: 100%; text-align: left; display: flex; gap: 12px; padding: 9px 12px; border-radius: 10px; border: none; background: none; color: inherit; font: 15px 'DM Sans', Arial, sans-serif; cursor: pointer; }
+.drawer-list button:hover { background: rgba(255,255,255,.08); }
+.drawer-list button.cur { background: #A4553C; }
+.drawer-list .n { color: #CDBFB7; width: 22px; flex: none; font-variant-numeric: tabular-nums; }
+.drawer-list button.cur .n { color: #F7F1EC; }
+
+.notes { position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); width: min(860px, 92vw); z-index: 19;
+  background: rgba(43,35,32,.94); color: #F7F1EC; border-radius: 16px; padding: 16px 22px; font: 16px/1.5 'DM Sans', Arial, sans-serif;
+  max-height: 34vh; overflow-y: auto; animation: fadein 250ms ease both; }
+.notes[hidden] { display: none; }
+.notes-label { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #E2A88E; margin-bottom: 6px; }
+
+.hint { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 18; color: #CDBFB7;
+  font: 13px 'DM Sans', Arial, sans-serif; background: rgba(43,35,32,.8); padding: 6px 14px; border-radius: 999px;
+  animation: hintOut 600ms ease 4s both; pointer-events: none; }
+@keyframes hintOut { to { opacity: 0; } }
+
+@media (hover: none) { .controls { opacity: 1; } .hint { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- print / PDF ---------- */
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  body { background: none; overflow: visible; }
+  .viewport { position: static; display: block; }
+  .stage { position: static; transform: none !important; width: auto; height: auto; }
+  .stage > section { display: flex !important; position: relative; box-shadow: none; page-break-after: always; break-after: page; }
+  .progress, .controls, .drawer, .notes, .hint, .sim-reset { display: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.pn::after { content: none !important; }
+
+#kr-klaim .head { margin-bottom: 24px !important; }
+#kr-klaim .tbl td { line-height: 1.35; }
+#kr-klaim { padding-top: 100px; }
+
+/* W3B feed image + zoom */
+.feed { width: 1000px; flex: none; margin: 0; }
+.feed img { display: block; width: 1000px; height: 529px; object-fit: cover; border-radius: 20px; cursor: zoom-in; box-shadow: 0 18px 40px rgba(43,35,32,.18); transition: transform 300ms ease; }
+.feed img:hover { transform: scale(1.01); }
+.feed figcaption { margin-top: 10px; }
+.zoom { position: fixed; inset: 0; z-index: 40; background: rgba(20,16,15,.92); display: grid; place-items: center; cursor: zoom-out; animation: fadein 250ms ease both; padding: 3vmin; }
+.zoom img { max-width: 100%; max-height: 100%; border-radius: 12px; animation: rise 350ms cubic-bezier(.2,.7,.2,1) both; }
+@media print { .feed figcaption { display: none; } }
+
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><div class="progress-fill"></div></div>
+<main class="viewport" aria-live="polite">
+<div class="stage">
+<section id="cover" data-section="Pembuka" class="dark cover" data-transition="fade">
+<svg class="drops fadein" style="--i:2" aria-label="Ilustrasi botol serum dan krim" width="416" height="560" viewBox="0 0 416 560"><rect x="40" y="120" width="140" height="400" rx="36" fill="#3A302C"/><rect x="78" y="60" width="64" height="70" rx="12" fill="#E2A88E"/><rect x="230" y="300" width="160" height="220" rx="40" fill="#E8C9B8"/><rect x="250" y="270" width="120" height="40" rx="12" fill="#A4553C"/><circle cx="110" cy="330" r="34" fill="#E2A88E" opacity="0.55"/></svg>
+<p class="eyebrow rise" style="--i:0">Sharing session · Desember 2026</p>
+<div>
+<h1 class="rise" style="--i:1; width:1180px">Dari sample<br>jadi brand</h1>
+<p class="lead rise" style="--i:2; width:1100px; margin-top:36px">Ringkasan dari jawaban Ci Yuty soal Glowing Set dan Brightening Set.</p>
+</div>
+<p class="ft rise" style="--i:3">BAIK Digital</p>
+<aside>Isi deck ini disusun dari jawaban Ci atas 10 pertanyaan yang kami kirim, untuk sharing saja. Hari ini kita bahas konteks, framework, lima variabel, catatan kritis, lalu checklist.</aside>
+</section>
+<section id="thanks" class="blush">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Sebelum mulai</p>
+<h2 class="rise" style="--i:1; width:1500px">Dasar isi deck ini</h2>
+</div>
+<div class="row">
+<div class="card rise" style="--i:2"><p class="num">10</p><h3>Pertanyaan dijawab</h3><p class="cb">Dari profil pembeli sampai modal per set. Isi deck ini disusun dari jawaban tersebut.</p></div>
+<div class="card rise" style="--i:3"><p class="num">5</p><h3>Penguji</h3><p class="cb">Hasil pemakaian mereka jadi bahan utama untuk konten dan pesan jualan.</p></div>
+<div class="card rise" style="--i:4"><p class="num">1</p><h3>Tujuan</h3><p class="cb">Daftar langkah sebelum launch, lengkap dengan urutan dan tenggatnya, yang bisa Ci jalankan sendiri.</p></div>
+</div>
+<div class="foot"><p class="ft">Kalau ada data yang tidak sesuai dengan kondisi Ci, langsung dikoreksi saja.</p><div class="pn"></div></div>
+<aside>Deck ini untuk sharing saja, bukan penawaran jasa. Semua angka dan kutipan di deck ini berasal dari jawaban Ci. Kalau ada yang tidak sesuai, langsung dikoreksi saja supaya hitungannya ikut benar.</aside>
+</section>
+<section id="agenda">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Agenda</p>
+<h2 class="rise" style="--i:1">Lima bagian</h2>
+</div>
+<div class="ag">
+<div class="agi rise" style="--i:2"><p class="num">01</p><h3 class="agt">Konteks</h3><p class="agd">Dua set, lima penguji, target launch, kompetitor, benchmark W3B</p></div>
+<div class="agi rise" style="--i:3"><p class="num">02</p><h3 class="agt">Framework</h3><p class="agd">Tipe pembeli, pesan, dan bukti yang sudah ada</p></div>
+<div class="agi rise" style="--i:4"><p class="num">03</p><h3 class="agt">Lima variabel</h3><p class="agd">Produk, harga, konten, KOL, pembelian ulang</p></div>
+<div class="agi rise" style="--i:5"><p class="num">04</p><h3 class="agt">Catatan kritis</h3><p class="agd">Asumsi yang belum terbukti dan risikonya</p></div>
+<div class="agi rise" style="--i:6"><p class="num">05</p><h3 class="agt">Checklist dan langkah kerja</h3><p class="agd">Yang perlu siap sebelum launch dan angka yang dipantau</p></div>
+</div>
+<div class="foot"><p class="ft">Sharing session · Ci Yuty</p><div class="pn"></div></div>
+<aside>Lima bagian. Bagian 04 baru: isinya asumsi yang belum terbukti, supaya Ci juga tahu bagian mana yang masih lemah sebelum keluar budget besar.</aside>
+</section>
+<section id="div1" data-section="01 Konteks" class="dark divider" data-transition="fade">
+<p class="bignum rise" style="--i:0">01</p>
+<h1 class="rise" style="--i:1; width:1400px">Konteks</h1>
+<p class="lead rise" style="--i:2; width:1200px; margin-top:28px">Ringkasan dari jawaban Ci. Silakan dikoreksi kalau ada yang tidak tepat.</p>
+<aside>Bagian pertama, ringkasan dari jawaban Ci.</aside>
+</section>
+<section id="ctx-sets">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Konteks · Dua set</p>
+<h2 class="rise" style="--i:1">Dua set yang disiapkan</h2>
+</div>
+<div class="row">
+<div class="card rise" style="--i:2">
+<p class="tag hot">Glowing Set · Rp800 ribu</p>
+<p class="say">“Skin barrier kuat, muka yang merah dan kering bisa reda kurang dari 1 bulan, makin lama makin glowing dan hydrate.”</p>
+<p class="cb">1 serum + 1 krim · untuk kulit sensitif dan skin barrier yang rusak</p>
+<p class="meta">Modal botol + box: Rp278 ribu · isi 30 ml, habis 2 sampai 3 bulan</p>
+</div>
+<div class="card deep rise" style="--i:3">
+<p class="tag hot">Brightening Set · Rp1,2 juta</p>
+<p class="say">“PD keluar tanpa harus ditutup bedak, foundation, atau tone up cream.”</p>
+<p class="cb">3 serum (brighter, moisture, softer) + 1 krim · untuk warna kulit rata dan cerah</p>
+<p class="meta">Modal botol + box: Rp345 ribu · isi 30 ml, habis 2 sampai 3 bulan</p>
+</div>
+</div>
+<div class="foot"><p class="ft">Kalimat di tanda kutip dari jawaban Ci, ejaannya dirapikan</p><div class="pn"></div></div>
+<aside>Dua set Ci. Kalimat dalam tanda kutip adalah janji Ci sendiri, hanya ejaannya dirapikan. Kata "kurang dari 1 bulan" perlu dicek di izin BPOM sebelum dipakai di konten. Modal per set belum termasuk ongkir, paper bag, dan biaya lain.</aside>
+</section>
+<section id="ctx-testers">
+<div class="head" style="margin-bottom:36px">
+<p class="eyebrow rise" style="--i:0">Konteks · Lima penguji</p>
+<h2 class="rise" style="--i:1">Hasil dari lima penguji</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:5%">#</th><th style="width:27%">Kondisi awal</th><th style="width:15%">Set</th><th style="width:53%">Yang terjadi</th></tr>
+<tr><td>1</td><td>Kering dan terkelupas berbulan‑bulan, sempat pakai krim dokter</td><td>Glowing</td><td>1 minggu kening tidak terkelupas. Hidung membaik setelah 4 hari masker (produk terpisah) + 2 hari Glowing Set.</td></tr>
+<tr class="alt"><td>2</td><td>Samping hidung selalu merah</td><td>Glowing, lalu Brightening</td><td>Merah reda dalam beberapa hari, makin glowing. Brightening tidak perih, hasil belum ada.</td></tr>
+<tr><td>3</td><td>Kulit tanpa masalah, pemakai La Mer dan Fresh</td><td>Glowing, lalu Brightening</td><td>Glowing terasa hidrasi, mau ganti La Mer kalau lebih murah. Brightening terasa perih sekali, tidak suka.</td></tr>
+<tr class="alt"><td>4</td><td>Ingin kulit lebih cerah</td><td>Brightening</td><td>Awalnya tingling seperti ketarik, sekarang kulit makin kilat.</td></tr>
+<tr><td>5</td><td>Suami Ci</td><td>Brightening</td><td>Sedikit perih di awal, sekarang agak kilat dan bersih, tapi belum “gong”.</td></tr>
+</table>
+</div>
+<div class="foot"><p class="ft">Diringkas dari cerita Ci. Belum diukur secara formal, dan semua penguji berasal dari lingkaran dekat Ci.</p><div class="pn"></div></div>
+<aside>Lima penguji. Glowing Set: dua kulit bermasalah membaik. Brightening: tiga dari empat penguji merasakan perih atau tingling di awal. Semua penguji dari lingkaran dekat Ci, jadi ini bukti awal. Di bagian 04 kita bahas cara menambah bukti.</aside>
+</section>
+<section id="ctx-launch">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Konteks · Target launch</p>
+<h2 class="rise" style="--i:1">Hitungan dari target Ci</h2>
+</div>
+<div class="row" style="gap:24px">
+<div class="card rise" style="--i:2"><p class="lbl">Stok awal</p><p class="big" style="font-size:80px">600</p><p class="cb">set, 300 per varian</p></div>
+<div class="card rise" style="--i:3"><p class="lbl">Target 3 bulan (50%)</p><p class="big" style="font-size:80px">300</p><p class="cb">set, sekitar 50 set per varian per bulan</p></div>
+<div class="card rise" style="--i:4"><p class="lbl">Omzet kalau target tercapai</p><p class="big r" style="font-size:80px; white-space:nowrap">Rp300jt</p><p class="cb">150 Glowing (Rp120 jt) + 150 Brightening (Rp180 jt)</p></div>
+<div class="card deep rise" style="--i:5"><p class="lbl" style="color:var(--muted-d)">Margin kotor kalau target tercapai</p><p class="big r" style="font-size:80px; white-space:nowrap; color:var(--rose-d)">±Rp206jt</p><p class="cb">150 × Rp522 rb + 150 × Rp855 rb. Sebelum ongkir, paper bag, komisi reseller, biaya platform, dan marketing.</p></div>
+</div>
+<div class="callout rise" style="--i:6">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+<p class="callout-t">Modal produk 600 set sekitar <b>Rp187 juta</b>. Dari budget Rp500 juta, masih ada sekitar <b>Rp313 juta</b> untuk packaging tambahan, marketing, dan operasional.</p>
+</div>
+<div class="foot"><p class="ft">Modal per set dari jawaban Ci: Rp278 rb dan Rp345 rb, belum termasuk ongkir dan paper bag</p><div class="pn"></div></div>
+<aside>Target Ci: 50 persen stok terjual dalam 3 bulan, yaitu 300 set atau sekitar 50 set per varian per bulan. Omzetnya sekitar 300 juta. Angka yang paling penting untuk keputusan budget adalah margin kotor: sekitar 206 juta, sebelum ongkir, paper bag, komisi, fee platform, dan marketing. Modal produk 600 set sekitar 187 juta, jadi sisa budget sekitar 313 juta.</aside>
+</section>
+<section id="ctx-kompetitor">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Konteks · Kompetitor</p>
+<h2 class="rise" style="--i:1">Kompetitor yang Ci sebut</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:18%">Merek</th><th style="width:42%">Yang Ci ceritakan</th><th style="width:40%">Artinya untuk Ci</th></tr>
+<tr><td><b>M Joptim</b></td><td>Harga serupa. Ci pernah pakai, hasilnya tidak gong</td><td>Hasil yang terasa jelas bisa jadi pembeda</td></tr>
+<tr class="alt"><td><b>Louise Choice</b></td><td>Harga serupa. Sangat terkenal di TikTok dan Shopee, Ci belum pernah coba</td><td>Pesaing terbesar di channel yang sama. Konten dan review-nya layak dipelajari</td></tr>
+<tr><td><b>Eira</b></td><td>Brand Medan. Beberapa orang cocok, tapi banyak teman Ci tidak cocok</td><td>Pembeli kulit sensitif sudah pernah kecewa, jadi panduan pakai dan follow-up penting</td></tr>
+<tr class="alt"><td><b>Huameets</b></td><td>Produk serupa persis, dijual Rp3,6 juta, baru mau masuk Indonesia</td><td>Jadi dasar pembanding harga, tapi juga pesaing langsung kalau sudah masuk</td></tr>
+</table>
+</div>
+<div class="callout rise" style="--i:3">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.8 1.2 6.9-6.2-3.2-6.2 3.2L7 14.1 2 9.3l6.9-1z"/></svg>
+<p class="callout-t"><b>Posisi yang Ci inginkan:</b> terlihat sekelas Dior dan La Mer (1 produk mulai Rp5 juta), tapi bisa dibeli dengan harga terjangkau.</p>
+</div>
+<div class="foot"><p class="ft">Dari jawaban Ci. Nama merek lain untuk pemahaman internal, tidak untuk konten.</p><div class="pn"></div></div>
+<aside>Empat kompetitor yang Ci sebut. Louise Choice paling kuat di TikTok dan Shopee. Huameets paling penting: produknya serupa persis dengan harga 3,6 juta, jadi jadi pembanding harga, tapi juga bisa jadi pesaing langsung kalau masuk Indonesia. Posisi yang Ci inginkan: terlihat sekelas Dior dan La Mer dengan harga terjangkau.</aside>
+</section>
+<section id="bm-pasar">
+<div class="head" style="margin-bottom:36px">
+<p class="eyebrow rise" style="--i:0">Benchmark · W3B Selfcare</p>
+<h2 class="rise" style="--i:1">Brand lokal seharga Rp990 rb sudah laku</h2>
+</div>
+<div class="row" style="gap:40px">
+<div class="rise" style="--i:2; width:980px; flex:none">
+<table class="tbl" style="font-size:26px">
+<tr class="hd"><th style="width:34%">Paket di Shopee</th><th style="width:20%; text-align:right">Harga</th><th style="width:20%; text-align:right">Terjual</th><th style="width:26%; text-align:right">Omzet</th></tr>
+<tr><td>1 botol 30 ml</td><td style="text-align:right">Rp990 rb</td><td style="text-align:right">867</td><td style="text-align:right">Rp858 jt</td></tr>
+<tr class="alt"><td>2 botol (hemat 8%)</td><td style="text-align:right">Rp1,82 jt</td><td style="text-align:right">128</td><td style="text-align:right">Rp233 jt</td></tr>
+<tr><td>3 botol (hemat 12%)</td><td style="text-align:right">Rp2,6 jt</td><td style="text-align:right">28</td><td style="text-align:right">Rp73 jt</td></tr>
+<tr class="alt"><td><b>Total 30 hari</b></td><td></td><td style="text-align:right"><b>1.023</b></td><td style="text-align:right"><b>Rp1,16 M</b></td></tr>
+</table>
+<p class="small" style="margin-top:20px">Sekitar 1.200 botol dalam 30 hari. 15% transaksi memilih paket 2 atau 3 botol.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:20px">
+<div class="card rise" style="--i:3; padding:28px 32px; gap:8px"><p class="lbl">Produk W3B</p><p class="cb" style="color:var(--ink)">1 SKU: sunscreen + moisturizer SPF 45, 30 ml</p></div>
+<div class="card deep rise" style="--i:4; padding:28px 32px; gap:8px"><p class="lbl" style="color:var(--muted-d)">Glowing Set Ci · Rp800 rb</p><p class="cb">Lebih murah dari satu botol W3B, dengan 2 produk dalam satu set.</p></div>
+</div>
+</div>
+<div class="callout rise" style="--i:5">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+<p class="callout-t">Pembeli skincare lokal di harga sekitar Rp1 juta sudah ada. Kategorinya berbeda (sunscreen harian), jadi ini bukti pasar, bukan jaminan untuk produk Ci.</p>
+</div>
+<div class="foot"><p class="ft">Angka Shopee: estimasi tool analitik, toko resmi, 30 hari sampai 11 Des 2026. Bukan laporan resmi W3B.</p><div class="pn"></div></div>
+<aside>W3B Selfcare kami pakai sebagai benchmark karena harganya mirip: satu botol 990 ribu. Di toko resmi Shopee, dalam 30 hari terjual sekitar seribu transaksi dengan omzet sekitar 1,16 miliar. Ini estimasi tool analitik, bukan laporan resmi. Artinya, kekhawatiran Ci soal harga terlalu mahal belum tentu benar: pembeli di kisaran ini ada. Tapi kategorinya berbeda dan W3B memakai banyak selebriti, jadi angkanya tidak bisa langsung dibandingkan.</aside>
+</section>
+<section id="bm-konten">
+<div class="head" style="margin-bottom:40px">
+<p class="eyebrow rise" style="--i:0">Benchmark · Instagram W3B (300 post)</p>
+<h2 class="rise" style="--i:1">Video orang bercerita jauh di atas gambar brand</h2>
+</div>
+<p class="lbl rise" style="--i:2; margin-bottom:20px">Median like per post, Feb–Des 2026</p>
+<div class="rise" style="--i:2; display:flex; flex-direction:column; gap:18px">
+<div style="display:flex; align-items:center; gap:24px"><p style="width:260px; font-size:28px">Video (64 post)</p><div style="width:1100px; height:44px; background:var(--rose); border-radius:8px" data-bar></div><p class="num" style="font-size:40px">136</p></div>
+<div style="display:flex; align-items:center; gap:24px"><p style="width:260px; font-size:28px">Carousel (24 post)</p><div style="width:97px; height:44px; background:var(--rose-l); border-radius:8px" data-bar></div><p class="num" style="font-size:40px; color:var(--muted)">12</p></div>
+<div style="display:flex; align-items:center; gap:24px"><p style="width:260px; font-size:28px">Gambar (212 post)</p><div style="width:81px; height:44px; background:var(--rose-l); border-radius:8px" data-bar></div><p class="num" style="font-size:40px; color:var(--muted)">10</p></div>
+</div>
+<div class="row" style="gap:24px; margin-top:48px">
+<div class="card rise" style="--i:3; padding:28px 32px; gap:8px"><p class="num">72%</p><p class="cb">dari semua like datang dari 10 post teratas. Semuanya video.</p></div>
+<div class="card rise" style="--i:4; padding:28px 32px; gap:8px"><p class="num">184 / 300</p><p class="cb">post dapat kurang dari 15 like. Semuanya gambar atau carousel, hampir semua tanpa kreator.</p></div>
+<div class="card deep rise" style="--i:5; padding:28px 32px; gap:8px"><p class="num">Pola teratas</p><p class="cb">Orang bercerita “dulu malas skincare karena ribet”, lalu menunjukkan satu produk yang ia pakai.</p></div>
+</div>
+<div class="foot"><p class="ft">Like dan komentar saja. Views, saves, dan shares tidak tersedia dari sumber data.</p><div class="pn"></div></div>
+<aside>Dari 300 post Instagram W3B, video dapat median 136 like, gambar cuma 10. Sepuluh post teratas menyumbang 72 persen semua like, dan semuanya video orang bercerita. Untuk Ci, ini menguatkan saran di bagian konten: video 15 detik dari HP dengan cerita penguji lebih berguna daripada banyak gambar feed.</aside>
+</section>
+<section id="bm-pola">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Benchmark · Cara W3B berjualan</p>
+<h2 class="rise" style="--i:1">Empat pola dari iklan dan Instagram W3B</h2>
+</div>
+<div class="row" style="gap:24px">
+<div class="card rise" style="--i:2; padding:32px"><p class="tag hot">Pesan</p><h3 style="font-size:36px">Satu janji diulang</h3><p class="cb">“Skincare tidak harus ribet, satu botol enam manfaat.” Dipakai di 131 dari 300 caption, dan satu naskah iklan diulang 27 kali.</p></div>
+<div class="card rise" style="--i:3; padding:32px"><p class="tag hot">Bukti</p><h3 style="font-size:36px">Tokoh dan kreator</h3><p class="cb">Anggun, Grace Tahir, dan kreator lain. Iklan yang tayang paling lama (200+ hari) kebanyakan video kreator dan testimoni.</p></div>
+<div class="card rise" style="--i:4; padding:32px"><p class="tag hot">Channel</p><h3 style="font-size:36px">Iklan ke Shopee</h3><p class="cb">46 dari 69 iklan menuju satu listing Shopee. Website dan WhatsApp dipakai untuk paket hemat dan gratis ongkir.</p></div>
+<div class="card deep rise" style="--i:5; padding:32px"><p class="tag hot">Format</p><h3 style="font-size:36px">Hampir semua video</h3><p class="cb">68 dari 69 iklan berupa video, sebagian besar hanya di Instagram.</p></div>
+</div>
+<div class="foot"><p class="ft">Sumber: Meta Ads Library (69 iklan, ditarik 11 Des 2026) dan 300 post Instagram. Spend dan audiens iklan tidak tersedia.</p><div class="pn"></div></div>
+<aside>Empat pola W3B. Satu janji yang diulang terus. Bukti dari tokoh dan kreator, dan iklan yang paling lama bertahan kebanyakan video kreator dan testimoni. Iklan diarahkan ke Shopee, sementara WhatsApp dan website untuk pembelian langsung. Dan hampir semua iklan berupa video. Lama tayang iklan hanya indikasi, karena data spend tidak terbuka.</aside>
+</section>
+<section id="bm-visual">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Benchmark · Feed Instagram W3B</p>
+<h2 class="rise" style="--i:1">Tampilan feed W3B: satu warna, botol selalu terlihat</h2>
+</div>
+<div class="row" style="gap:40px; align-items:flex-start">
+<figure class="feed rise" style="--i:2">
+<img src="assets/w3b-feed.webp" width="1000" height="529" alt="Sepuluh post Instagram W3B Selfcare: potret tokoh memegang botol emas di latar merah marun, kutipan dokter, grafis tas travel, tampilan chat, dan foto close-up botol" data-zoom>
+<figcaption class="ctrl-s">5 format: potret tokoh, kutipan dokter, isi tas travel, tampilan chat, close-up produk · klik untuk memperbesar</figcaption>
+</figure>
+<div style="flex:1; display:flex; flex-direction:column; gap:16px">
+<div class="card rise" style="--i:3; padding:24px 28px; gap:6px"><p class="num" style="font-size:36px">9 / 10</p><p class="cb">tile memperlihatkan botol emasnya, termasuk di grafis dan tampilan chat.</p></div>
+<div class="card rise" style="--i:4; padding:24px 28px; gap:6px"><p class="num" style="font-size:36px">2 warna</p><p class="cb">Merah marun dan krem, ditambah emas dari botol. Feed terlihat seragam dan mahal.</p></div>
+<div class="card deep rise" style="--i:6; padding:24px 28px; gap:6px"><p class="num" style="font-size:36px">Untuk Ci</p><p class="cb">Kesan premium dibangun lewat warna yang konsisten dan produk yang selalu tampil. Bisa ditiru dengan penguji asli, tanpa selebriti.</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Sumber: tangkapan layar feed Instagram @w3bselfcare, Des 2026. Hanya sebagai referensi.</p><div class="pn"></div></div>
+<aside>Ini tampilan feed W3B. Yang paling terasa: warnanya seragam, merah marun dan krem dengan botol emas, dan botolnya muncul di hampir semua post. Formatnya bervariasi: potret tokoh, kutipan dokter, isi tas travel, tampilan chat, dan close-up produk. Untuk Ci, kesan premium seperti ini tidak butuh selebriti. Cukup satu palet warna dan produk yang selalu terlihat, dengan penguji asli sebagai wajahnya.</aside>
+</section>
+<section id="bm-ci">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Benchmark · Untuk Ci</p>
+<h2 class="rise" style="--i:1">Yang bisa diambil dari W3B, dan celahnya</h2>
+</div>
+<div class="row" style="gap:24px">
+<div class="card rise" style="--i:2; padding:32px"><p class="tag hot">Bisa diambil</p>
+<ul style="margin:0; padding-left:30px; font-size:24px; line-height:1.5; color:var(--muted)">
+<li>Satu janji per set, diulang di semua konten</li>
+<li>Video orang bercerita, bukan gambar brand</li>
+<li>Iklan ke Shopee, WhatsApp untuk pembeli dekat</li>
+<li>Paket hemat 2 set setelah ada pembeli ulang</li>
+</ul></div>
+<div class="card rise" style="--i:3; padding:32px"><p class="tag">Tidak perlu ditiru</p>
+<ul style="margin:0; padding-left:30px; font-size:24px; line-height:1.5; color:var(--muted)">
+<li>Selebriti: biayanya di luar sisa budget Rp313 jt. Ganti dengan penguji asli dan micro KOL</li>
+<li>Puluhan iklan dengan naskah yang sama sebelum ada bukti naskah mana yang jalan</li>
+</ul></div>
+<div class="card deep rise" style="--i:4; padding:32px"><p class="tag hot">Celah W3B</p>
+<ul style="margin:0; padding-left:30px; font-size:24px; line-height:1.5; color:var(--muted-d)">
+<li>Tidak terlihat before-after di caption maupun website</li>
+<li>Edukasi ahli hanya di 3 iklan</li>
+<li>Testimoni pelanggan biasa hanya di website, tanpa nama</li>
+</ul>
+<p class="cb" style="margin-top:8px">Cerita penguji kulit sensitif Ci, dengan foto hari 0, 14, 28, bisa mengisi celah ini.</p></div>
+</div>
+<div class="foot"><p class="ft">Foto before-after tetap perlu kondisi yang sama dan klaim sesuai izin BPOM</p><div class="pn"></div></div>
+<aside>Yang bisa Ci ambil: satu janji per set, video orang bercerita, Shopee untuk iklan dan WhatsApp untuk lingkaran dekat, dan paket hemat setelah ada pembeli ulang. Yang tidak perlu ditiru: selebriti, karena biayanya jauh di luar budget. Celah W3B justru di bukti: tidak ada before-after dan testimoni pelanggan biasa sangat sedikit. Di sini cerita penguji Ci bisa jadi pembeda, asal fotonya jujur dan klaimnya sesuai BPOM.</aside>
+</section>
+<section id="div2" data-section="02 Framework" class="dark divider" data-transition="fade">
+<p class="bignum rise" style="--i:0">02</p>
+<h1 class="rise" style="--i:1; width:1400px">Framework</h1>
+<p class="lead rise" style="--i:2; width:1200px; margin-top:28px">Tipe pembeli, pesan, dan bukti yang sudah ada.</p>
+<aside>Bagian kedua: siapa pembelinya, apa yang perlu dia percaya, dan bukti apa yang sudah ada.</aside>
+</section>
+<section id="fw-icp">
+<div class="head" style="margin-bottom:36px">
+<p class="eyebrow rise" style="--i:0">Framework · Pembeli × Pesan × Bukti</p>
+<h2 class="rise" style="--i:1">Tiga tipe pembeli dari jawaban Ci</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:24%">Siapa pembelinya</th><th style="width:16%">Tawarkan</th><th style="width:26%">Yang harus dia percaya</th><th style="width:16%">Bukti</th><th style="width:18%">Orang pertama</th></tr>
+<tr><td>Kulit merah, kering, skin barrier rusak, belum ketemu skincare yang cocok</td><td>Glowing Set</td><td>Kulit sensitif pun bisa kembali tenang dan terhidrasi</td><td>Penguji 1 dan 2</td><td>Ipar, kakak, Christine, Yuline</td></tr>
+<tr class="alt"><td>Kulit sudah sehat, ingin warna rata dan cerah</td><td>Brightening Set, setelah Glowing</td><td>Bisa PD keluar tanpa bedak atau foundation</td><td>Penguji 4</td><td>Rinda</td></tr>
+<tr><td>Biasa pakai krim mahal seperti La Mer atau Fresh</td><td>Glowing Set</td><td>Hidrasinya setara, harganya jauh lebih masuk akal</td><td>Penguji 3</td><td>Teman dengan kebiasaan serupa</td></tr>
+</table>
+</div>
+<div class="callout rise" style="--i:3">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+<p class="callout-t">Satu konten sebaiknya fokus ke satu tipe pembeli. Pesannya lebih jelas, dan hasil antar konten lebih mudah dibandingkan.</p>
+</div>
+<div class="foot"><p class="ft">Sharing session · Ci Yuty</p><div class="pn"></div></div>
+<aside>Tiga tipe pembeli dari jawaban Ci. Kulit bermasalah: Glowing Set, buktinya dari penguji 1 dan 2. Kulit sehat yang ingin cerah: Brightening Set. Pemakai krim mahal: penguji 3 bilang mau pindah kalau harganya lebih murah. Nama merek lain dipakai di sini untuk diskusi internal saja, tidak untuk konten.</aside>
+</section>
+<section id="fw-ladder">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Framework · Urutan pembelian</p>
+<h2 class="rise" style="--i:1">Urutan yang disarankan: Glowing, lalu Brightening</h2>
+</div>
+<div class="ladder">
+<div class="lstep rise" style="--i:2"><p class="num">1</p><h3>Glowing Set</h3><p class="cb">Produk pertama. Fokus memperkuat skin barrier.</p></div>
+<div class="arr fadein" style="--i:3" aria-hidden="true"></div>
+<div class="lstep rise" style="--i:3"><p class="num">2</p><h3>Brightening Set</h3><p class="cb">Setelah kulit lebih stabil, untuk mengurangi risiko kering atau perih.</p></div>
+<div class="arr fadein" style="--i:4" aria-hidden="true"></div>
+<div class="lstep go rise" style="--i:4"><p class="num">3</p><h3>Beli lagi</h3><p class="cb">Isi 30 ml habis dalam 2–3 bulan. Pembelian ulang mulai terlihat di periode ini.</p></div>
+</div>
+<div class="callout rise" style="--i:5">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg>
+<p class="callout-t">Dari Ci: <i>“Start di glowing biar skin barrier kuat dan kulit tidak kering, baru masuk ke brightening set.”</i> <b>Data penguji masih campur:</b> penguji 2 mulai dari Glowing dan tidak perih, penguji 3 juga mulai dari Glowing tapi tetap sangat perih.</p>
+</div>
+<div class="foot"><p class="ft">Sharing session · Ci Yuty</p><div class="pn"></div></div>
+<aside>Urutan ini dari penjelasan Ci sendiri. Data penguji masih campur: penguji 2 pakai Glowing dulu dan tidak perih di Brightening, penguji 3 juga pakai Glowing dulu tapi tetap sangat perih. Jadi urutan ini sebaiknya dipakai sebagai saran dulu, sambil diuji ke penguji baru. Caranya ada di bagian 04.</aside>
+</section>
+<section id="div3" data-section="03 Lima variabel" class="dark divider" data-transition="fade">
+<p class="bignum rise" style="--i:0">03</p>
+<h1 class="rise" style="--i:1; width:1400px">Lima variabel</h1>
+<p class="lead rise" style="--i:2; width:1200px; margin-top:28px">Produk, harga, konten, KOL, dan pembelian ulang.</p>
+<aside>Bagian ketiga, lima hal yang paling menentukan hasil launch, dengan data dari jawaban Ci.</aside>
+</section>
+<section id="v-produk">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Variabel 1 / 5 · Produk</p>
+<h2 class="rise" style="--i:1">Glowing Set sebagai produk utama</h2>
+</div>
+<div class="row">
+<div class="card rise" style="--i:2">
+<p class="tag hot">Glowing Set · produk utama</p>
+<h3>Alasannya</h3>
+<ul style="margin:0; padding-left:30px; font-size:26px; line-height:1.5; color:var(--muted)">
+<li>Dua penguji dengan kulit bermasalah melaporkan perbaikan</li>
+<li>Diterima oleh tiga kondisi kulit berbeda (kering, kemerahan, normal)</li>
+<li>Harga lebih rendah untuk pembelian pertama</li>
+<li>Bisa dilanjutkan ke Brightening Set</li>
+</ul>
+</div>
+<div class="card deep rise" style="--i:3">
+<p class="tag hot">Brightening Set · yang perlu disiapkan</p>
+<h3>3 dari 4 penguji merasa perih atau tingling di awal</h3>
+<ul style="margin:0; padding-left:30px; font-size:26px; line-height:1.5; color:var(--muted-d)">
+<li>Tanyakan ke pabrik: rasa perih seperti apa yang wajar, dan kapan harus berhenti pakai</li>
+<li>Panduan pakai untuk urutan 3 serum</li>
+<li>Disarankan dipakai setelah Glowing Set</li>
+<li>Tambah penguji sebelum diiklankan dalam skala besar</li>
+</ul>
+</div>
+</div>
+<div class="foot"><p class="ft">Sharing session · Ci Yuty</p><div class="pn"></div></div>
+<aside>Glowing Set jadi produk utama karena buktinya paling banyak, walaupun baru dari 3 orang. Brightening Set hasilnya ada, tapi 3 dari 4 penguji merasa perih atau tingling. Sebelum diiklankan besar: tanya pabrik, siapkan panduan pakai, dan tambah penguji.</aside>
+</section>
+<section id="v-harga">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Variabel 2 / 5 · Harga dan offer</p>
+<h2 class="rise" style="--i:1">Harga dipertahankan dulu, kenaikan diuji setelah ada testimoni</h2>
+</div>
+<div class="row" style="gap:40px">
+<div class="rise" style="--i:2; width:820px; flex:none">
+<table class="tbl" style="font-size:26px">
+<tr class="hd"><th style="width:40%"></th><th style="width:30%; text-align:right">Glowing</th><th style="width:30%; text-align:right">Brightening</th></tr>
+<tr><td>Harga jual</td><td style="text-align:right">Rp800 rb</td><td style="text-align:right">Rp1,2 jt</td></tr>
+<tr class="alt"><td>Modal botol + box</td><td style="text-align:right">Rp278 rb</td><td style="text-align:right">Rp345 rb</td></tr>
+<tr><td><b>Sisa per set</b></td><td style="text-align:right"><b>Rp522 rb</b></td><td style="text-align:right"><b>Rp855 rb</b></td></tr>
+<tr class="alt"><td>Sisa dari harga jual</td><td style="text-align:right">65%</td><td style="text-align:right">71%</td></tr>
+<tr><td>Per hari pemakaian</td><td style="text-align:right">Rp9–13 rb</td><td style="text-align:right">Rp13–20 rb</td></tr>
+</table>
+<p class="small" style="margin-top:20px">Ci merasa margin Glowing tipis. Sebelum biaya lain, sisanya masih 65% dari harga. Yang memotong adalah ongkir, paper bag, fee platform, komisi, dan marketing, jadi margin bersih perlu dihitung per channel.</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:20px">
+<div class="card rise" style="--i:3; padding:28px 32px; gap:8px"><h3 style="font-size:36px">Yang terjadi di penguji</h3><p class="cb">Awalnya dibilang mahal, lalu “reasonable” setelah tahu produk serupa dijual Rp3,6 juta. Satu penguji bilang harga berapa pun mau beli karena suka hasilnya.</p></div>
+<div class="card deep rise" style="--i:4; padding:28px 32px; gap:8px"><h3 style="font-size:36px">Artinya</h3><p class="cb">Rasa mahal muncul karena belum ada <b>pembanding</b>. Siapkan harga per hari dan kisaran produk sejenis di konten. Kenaikan harga lebih aman diuji di batch kedua, setelah testimoni dan review terkumpul.</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Angka dari jawaban Ci</p><div class="pn"></div></div>
+<aside>Dilema Ci: ingin harga lebih tinggi, tapi takut tidak ada pasar. Dari penguji, rasa mahal hilang begitu ada pembanding, dan satu penguji mau beli di harga berapa pun. Sebelum biaya lain, sisa per set 65 persen untuk Glowing dan 71 persen untuk Brightening. Saran: launch di harga sekarang, kumpulkan testimoni dan review, lalu uji harga lebih tinggi di batch kedua.</aside>
+</section>
+<section id="v-konten">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Variabel 3 / 5 · Konten</p>
+<h2 class="rise" style="--i:1">Empat ide video 15 detik</h2>
+</div>
+<div class="row" style="gap:24px">
+<div class="card rise" style="--i:2; padding:32px"><p class="tag hot">Social proof</p><h3 style="font-size:36px">Minggu pertama</h3><p class="cb">“Kulit kering dan terkelupas berbulan‑bulan. Ini minggu pertama pakai Glowing Set.” Cerita penguji 1, dengan izin tertulis.</p></div>
+<div class="card rise" style="--i:3; padding:32px"><p class="tag">Demo</p><h3 style="font-size:36px">Kenapa 3 serum?</h3><p class="cb">Urutan Brightening Set dalam 15 detik: brighter, moisture, softer, lalu krim.</p></div>
+<div class="card rise" style="--i:4; padding:32px"><p class="tag">Demo</p><h3 style="font-size:36px">Tanpa bedak</h3><p class="cb">Tampilan siap keluar rumah tanpa foundation, direkam langsung.</p></div>
+<div class="card deep rise" style="--i:5; padding:32px"><p class="tag hot">Pembanding</p><h3 style="font-size:36px">Hitung per hari</h3><p class="cb">“Sekitar Rp10 ribu per hari untuk pemakaian 2–3 bulan.” Tanpa menyebut merek lain.</p></div>
+</div>
+<div class="callout rise" style="--i:6">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>
+<p class="callout-t">Bisa direkam dengan HP. Yang perlu dijaga adalah kejelasan cerita dan pesannya.</p>
+</div>
+<div class="foot"><p class="ft">Sharing session · Ci Yuty</p><div class="pn"></div></div>
+<aside>Bahan video sudah ada di cerita penguji. Empat ide: cerita penguji 1, urutan tiga serum, tampilan tanpa bedak, dan harga per hari. Untuk video tanpa bedak, buktinya baru dari 1 penguji, jadi lihat catatan di bagian 04.</aside>
+</section>
+<section id="v-kol">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Variabel 4 / 5 · Key opinion leaders</p>
+<h2 class="rise" style="--i:1">Mulai dari lingkaran terdekat Ci</h2>
+</div>
+<div class="circles">
+<div class="card rise" style="--i:2"><p class="num">1</p><h3>Penguji &amp; keluarga</h3><p class="cb">Ipar, kakak, dan lima penguji. Minta izin pakai cerita dan foto mereka.</p><p class="meta">Hasil: testimoni asli</p></div>
+<div class="card rise" style="--i:3"><p class="num">2</p><h3>Teman yang cocok</h3><p class="cb">Christine dan Yuline untuk Glowing, Rinda untuk Brightening. Kirim produk + panduan, tanya kabar di minggu 2 sampai 4.</p><p class="meta">Hasil: cerita sebelum dan sesudah</p></div>
+<div class="card deep rise" style="--i:4"><p class="num">3</p><h3>Micro KOL kulit sensitif</h3><p class="cb">Setelah bukti terkumpul. Pilih yang audiensnya banyak membahas kulit sensitif atau skin barrier.</p><p class="meta">Hasil: jangkauan ke orang baru</p></div>
+</div>
+<div class="callout rise" style="--i:5">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M1 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/><path d="M16 3.1a4 4 0 0 1 0 7.8M23 21v-1a6 6 0 0 0-4-5.6"/></svg>
+<p class="callout-t">Reseller lebih mudah direkrut dari pembeli yang sudah puas karena mereka sudah memakai dan percaya produknya.</p>
+</div>
+<div class="foot"><p class="ft">Sharing session · Ci Yuty</p><div class="pn"></div></div>
+<aside>Mulai dari lingkaran terdekat: penguji dan keluarga untuk testimoni, lalu teman yang Ci sebut sendiri, Christine, Yuline, dan Rinda. Micro KOL setelah bukti terkumpul. Reseller paling mudah direkrut dari pembeli yang sudah puas.</aside>
+</section>
+<section id="v-retensi">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Variabel 5 / 5 · Pembelian ulang</p>
+<h2 class="rise" style="--i:1">Produk habis di bulan ke‑2, pengingat di minggu ke‑6</h2>
+</div>
+<div class="tl">
+<div class="tli rise" style="--i:2"><div class="tbar"></div><p class="tday">Hari 1</p><p class="ttl">Panduan pakai</p><p class="ttxt">Kirim urutan pakai lewat WhatsApp.</p></div>
+<div class="tli rise" style="--i:3"><div class="tbar"></div><p class="tday">Minggu 1</p><p class="ttl">Tanya kabar</p><p class="ttxt">Ada rasa perih? Bantu sebelum jadi keluhan.</p></div>
+<div class="tli rise" style="--i:4"><div class="tbar"></div><p class="tday">Minggu 4</p><p class="ttl">Minta cerita</p><p class="ttxt">Foto progres dan testimoni, dengan izin.</p></div>
+<div class="tli rise" style="--i:5"><div class="tbar on"></div><p class="tday">Minggu 6 sampai 8</p><p class="ttl">Ingatkan stok</p><p class="ttxt">Tawarkan isi ulang atau naik ke Brightening Set.</p></div>
+<div class="tli rise" style="--i:6"><div class="tbar on"></div><p class="tday">Bulan 3</p><p class="ttl">Beli lagi</p><p class="ttxt">Angka ini yang menunjukkan produk benar-benar dipakai sampai habis dan disukai.</p></div>
+</div>
+<div class="callout rise" style="--i:7">
+<svg class="callout-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.8 1.2 6.9-6.2-3.2-6.2 3.2L7 14.1 2 9.3l6.9-1z"/></svg>
+<p class="callout-t">Biaya menjaga pembeli lama umumnya lebih kecil dibanding mencari pembeli baru. Jadwal ini bisa dijalankan manual lewat WhatsApp.</p>
+</div>
+<div class="foot"><p class="ft">Isi 30 ml habis 2 sampai 3 bulan, dari jawaban Ci</p><div class="pn"></div></div>
+<aside>Isi 30 ml habis dalam 2 sampai 3 bulan, jadi pembelian ulang bisa dijadwalkan: hari 1 panduan, minggu 1 tanya kabar, minggu 4 minta cerita, minggu 6 sampai 8 ingatkan stok. Semua bisa manual lewat WhatsApp. Catatan: angka beli ulang baru bisa dievaluasi di bulan 4 sampai 6.</aside>
+</section>
+<section id="div-kritis" data-section="04 Catatan kritis" class="dark divider" data-transition="fade">
+<p class="bignum rise" style="--i:0">04</p>
+<h1 class="rise" style="--i:1; width:1400px">Catatan kritis</h1>
+<p class="lead rise" style="--i:2; width:1200px; margin-top:28px">Asumsi yang belum terbukti, dan apa yang bisa dilakukan sebelum launch.</p>
+<aside>Bagian keempat. Sampai sini isinya rencana. Bagian ini membahas bagian yang masih lemah: bukti produk, angka, dan klaim di konten. Semuanya masih bisa diperbaiki sebelum launch.</aside>
+</section>
+<section id="kr-bukti">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Catatan kritis · Bukti produk</p>
+<h2 class="rise" style="--i:1">Bukti yang ada masih awal</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:27%">Asumsi</th><th style="width:36%">Kenyataannya</th><th style="width:37%">Yang bisa dilakukan</th></tr>
+<tr><td><b>Glowing Set efektif untuk kulit sensitif</b></td><td>Baru 2 orang, keduanya kenal Ci, tanpa foto terukur. Hidung penguji 1 juga dibantu 4 hari masker, jadi bukan hasil Glowing Set saja</td><td>Tambah 10–15 penguji di luar keluarga, foto hari 0, 14, 28</td></tr>
+<tr class="alt"><td><b>Brightening Set membuat kulit cerah</b></td><td>Hanya 1 dari 4 penguji yang melaporkan hasil jelas. 1 belum ada hasil, 1 “belum gong”, 1 tidak suka</td><td>Jangan jadikan produk iklan utama sampai ada bukti tambahan</td></tr>
+<tr><td><b>Glowing dulu mencegah perih di Brightening</b></td><td>Masih campur: penguji 2 tidak perih, penguji 3 tetap sangat perih, padahal keduanya mulai dari Glowing</td><td>Uji ke penguji baru: separuh mulai dari Glowing, separuh langsung Brightening</td></tr>
+<tr class="alt"><td><b>Rasa perih itu wajar</b></td><td>Belum ada konfirmasi dari pabrik</td><td>Minta penjelasan tertulis dari pabrik sebelum panduan pakai dibuat</td></tr>
+</table>
+</div>
+<p class="small rise" style="--i:3; margin-top:24px">Penguji dari keluarga dan teman cenderung memberi penilaian lebih positif. Ini wajar, tapi perlu diimbangi dengan penguji yang tidak kenal Ci.</p>
+<div class="foot"><p class="ft">Catatan kritis 1 / 4</p><div class="pn"></div></div>
+<aside>Empat asumsi yang dipakai di deck ini belum terbukti kuat. Yang paling penting: Brightening baru 1 dari 4 penguji yang hasilnya jelas, dan urutan Glowing dulu belum terbukti mencegah perih karena hasil penguji 2 dan 3 berbeda. Langkah paling murah untuk menambah bukti adalah 10 sampai 15 penguji baru di luar keluarga, dengan foto hari 0, 14, dan 28.</aside>
+</section>
+<section id="kr-angka">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Catatan kritis · Angka</p>
+<h2 class="rise" style="--i:1">Target 3 bulan belum menutup budget</h2>
+</div>
+<div class="row" style="gap:24px">
+<div class="card rise" style="--i:2"><p class="lbl">Margin kotor kalau 300 set terjual</p><p class="big" style="font-size:80px; white-space:nowrap">±Rp206jt</p><p class="cb">Belum dipotong ongkir, paper bag, komisi reseller, dan biaya platform.</p></div>
+<div class="card rise" style="--i:3"><p class="lbl">Sisa budget di luar modal produk</p><p class="big" style="font-size:80px; white-space:nowrap">±Rp313jt</p><p class="cb">Untuk packaging, marketing, dan operasional.</p></div>
+<div class="card deep rise" style="--i:4"><p class="lbl" style="color:var(--muted-d)">Selisih kalau sisa budget dipakai penuh</p><p class="big r" style="font-size:80px; white-space:nowrap; color:var(--rose-d)">−Rp107jt</p><p class="cb">Kemungkinan besar 3 bulan pertama belum balik modal.</p></div>
+</div>
+<p class="rise" style="--i:5; margin-top:40px; margin-bottom:20px">Ini bukan masalah selama memang direncanakan begitu. Yang perlu ditetapkan dari awal:</p>
+<div class="row rise" style="--i:6; gap:24px">
+<div class="card" style="padding:28px 32px; gap:8px"><p class="num" style="font-size:36px">1</p><p class="cb" style="color:var(--ink)">Batas budget marketing per bulan</p></div>
+<div class="card" style="padding:28px 32px; gap:8px"><p class="num" style="font-size:36px">2</p><p class="cb" style="color:var(--ink)">Target bulan balik modal</p></div>
+<div class="card" style="padding:28px 32px; gap:8px"><p class="num" style="font-size:36px">3</p><p class="cb" style="color:var(--ink)">Kapan berhenti atau ganti strategi kalau angka di bawah target 2 bulan berturut-turut</p></div>
+</div>
+<div class="foot"><p class="ft">Catatan kritis 2 / 4 · Selisih = Rp206 jt − Rp313 jt</p><div class="pn"></div></div>
+<aside>Kalau target 300 set tercapai, margin kotornya sekitar 206 juta. Sisa budget di luar modal produk sekitar 313 juta. Kalau sisa budget dipakai penuh dalam 3 bulan, selisihnya sekitar minus 107 juta, sebelum ongkir, komisi, dan fee platform. Ini wajar untuk brand baru, asal Ci tetapkan dari awal batas budget per bulan, target bulan balik modal, dan kapan ganti strategi.</aside>
+</section>
+<section id="kr-simulasi">
+<div class="head" style="margin-bottom:36px">
+<p class="eyebrow rise" style="--i:0">Catatan kritis · Simulasi</p>
+<h2 class="rise" style="--i:1">Coba hitung sendiri: 3 bulan pertama</h2>
+</div>
+<div class="sim">
+<div class="sim-in rise" style="--i:2">
+<div class="ctrl"><div class="ctrl-top"><label class="ctrl-l" for="sim-g">Glowing Set terjual per bulan</label><output class="ctrl-v" data-for="g"></output></div><input id="sim-g" type="range" min="0" max="100" step="5" value="50" data-k="g"></div>
+<div class="ctrl"><div class="ctrl-top"><label class="ctrl-l" for="sim-b">Brightening Set terjual per bulan</label><output class="ctrl-v" data-for="b"></output></div><input id="sim-b" type="range" min="0" max="100" step="5" value="50" data-k="b"></div>
+<div class="ctrl"><div class="ctrl-top"><label class="ctrl-l" for="sim-c">Biaya lain per set terjual</label><output class="ctrl-v" data-for="c"></output></div><input id="sim-c" type="range" min="0" max="250000" step="10000" value="0" data-k="c"><p class="ctrl-s">Ongkir, paper bag, fee platform, komisi reseller</p></div>
+<div class="ctrl"><div class="ctrl-top"><label class="ctrl-l" for="sim-m">Biaya packaging, marketing, operasional</label><output class="ctrl-v" data-for="m"></output></div><input id="sim-m" type="range" min="0" max="450000000" step="1000000" value="313000000" data-k="m"><p class="ctrl-s">Total 3 bulan. Sisa budget Ci: ±Rp313 jt</p></div>
+<button class="sim-reset" type="button">Kembalikan ke angka awal</button>
+</div>
+<div class="sim-out rise" style="--i:3">
+<div class="res"><span>Set terjual dalam 3 bulan</span><b data-out="sets"></b></div>
+<div class="res"><span>Omzet</span><b data-out="omzet"></b></div>
+<div class="res"><span>Margin kotor (harga − modal botol + box)</span><b data-out="margin"></b></div>
+<div class="res minus"><span>Biaya lain per set × set terjual</span><b data-out="lain"></b></div>
+<div class="res minus"><span>Biaya packaging, marketing, operasional</span><b data-out="biaya"></b></div>
+<div class="res-total"><p class="lbl">Hasil 3 bulan</p><p class="big" data-out="hasil"></p></div>
+<p class="res-msg" data-out="msg"></p>
+<div class="flow" aria-hidden="true">
+<div class="flow-row"><span>Masuk</span><div class="flow-bar in" data-bar-in></div></div>
+<div class="flow-row"><span>Keluar</span><div class="flow-bar out" data-bar-out></div></div>
+</div>
+<p class="res-msg" data-out="stok"></p>
+</div>
+</div>
+<div class="foot"><p class="ft">Modal produk 600 set (±Rp187 jt) sudah keluar di depan dan tidak dihitung ulang di sini. Harga dan modal dari jawaban Ci.</p><div class="pn"></div></div>
+<aside>Slide ini bisa dimainkan langsung. Geser jumlah set terjual dan biaya, hasilnya ikut berubah. Angka awalnya sama dengan slide sebelumnya: 50 set per varian per bulan dan sisa budget 313 juta, hasilnya sekitar minus 106,5 juta. Slide sebelumnya membulatkan jadi 107. Coba naikkan biaya lain per set untuk melihat pengaruh ongkir, fee platform, dan komisi.</aside>
+</section>
+<section id="kr-stok">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Catatan kritis · Angka</p>
+<h2 class="rise" style="--i:1">Channel, stok, dan waktu evaluasi</h2>
+</div>
+<div class="row" style="gap:24px">
+<div class="card rise" style="--i:2"><p class="tag hot">Fee platform dan komisi</p><h3>Hitung per channel</h3><p class="cb">Biaya platform (Shopee, TikTok Shop) dan komisi reseller bisa memotong margin cukup besar. Hitung margin bersih per channel sebelum memilih channel.</p></div>
+<div class="card rise" style="--i:3"><p class="tag hot">Stok</p><h3>Habis dalam 6 bulan</h3><p class="cb">Stok sedang diproduksi dengan MOQ minimum 300 per varian. Dengan 50 set per varian per bulan, stok habis dalam 6 bulan. <b>Cek tanggal kedaluwarsa</b> batch pertama, dan dorong Glowing lebih dulu karena buktinya lebih kuat.</p></div>
+<div class="card deep rise" style="--i:4"><p class="tag hot">Pembelian ulang</p><h3>Evaluasi di bulan 4–6</h3><p class="cb">Pembeli bulan pertama baru habis di bulan 2–3, dan pembeli bulan berikutnya di luar periode. Jadi repeat order hampir tidak terbaca di 3 bulan pertama.</p></div>
+</div>
+<div class="foot"><p class="ft">Catatan kritis 3 / 4</p><div class="pn"></div></div>
+<aside>Tiga hal lain soal angka. Pertama, fee platform dan komisi reseller bisa memotong margin cukup besar, jadi hitung margin bersih per channel. Kedua, dengan kecepatan 50 set per varian per bulan, stok habis dalam 6 bulan, jadi cek tanggal kedaluwarsa. Porsi stok sudah tidak bisa diubah karena sedang diproduksi di MOQ minimum, jadi yang bisa diatur adalah produk mana yang didorong lebih dulu. Ketiga, repeat order baru bisa dinilai di bulan 4 sampai 6.</aside>
+</section>
+<section id="kr-klaim">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Catatan kritis · Klaim dan positioning</p>
+<h2 class="rise" style="--i:1">Hal yang bisa menghambat konten dan iklan</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:25%">Topik</th><th style="width:75%">Risiko dan yang perlu dilakukan</th></tr>
+<tr><td><b>Klaim kosmetik</b></td><td>Kata seperti “sembuh”, “mengobati”, atau “memperbaiki skin barrier yang rusak”, termasuk janji waktu seperti “reda kurang dari 1 bulan”, berpotensi dianggap klaim pengobatan. Sesuaikan semua klaim dengan yang disetujui di izin edar BPOM.</td></tr>
+<tr class="alt"><td><b>Menyebut merek lain</b></td><td>Membandingkan langsung dengan La Mer atau Fresh di konten berisiko secara etika iklan dan bisa ditolak saat review iklan platform. Cukup “krim premium” atau sebut kisaran harga.</td></tr>
+<tr><td><b>“PD tanpa bedak”</b></td><td>Janji paling menarik, tapi bukti paling tipis (1 penguji). Kalau hasilnya tidak sesuai harapan, review buruk akan muncul di produk paling mahal.</td></tr>
+<tr class="alt"><td><b>Harga Rp1,2 juta dari brand baru</b></td><td>Belum ada review publik. Pembanding “produk serupa Rp3,6 juta” harus jelas sumbernya kalau mau dipakai.</td></tr>
+<tr><td><b>“Tidak bikin jerawat”</b></td><td>Ci melihat sebagian pemakai La Mer berjerawat, sedangkan produk Ci tidak. Ini belum diuji, jadi belum bisa dipakai sebagai klaim.</td></tr>
+<tr class="alt"><td><b>Produk serupa Huameets</b></td><td>Kalau Huameets masuk Indonesia, pembeli bisa menemukan produk yang sama dengan merek lain. Pembedanya ada di cerita brand, panduan pakai, dan layanan.</td></tr>
+<tr><td><b>Before-after</b></td><td>Efektif, tapi perlu foto dengan kondisi yang sama (cahaya, sudut, tanpa filter). Kalau tidak, mudah dianggap tidak jujur.</td></tr>
+</table>
+</div>
+<div class="foot"><p class="ft">Catatan kritis 4 / 4</p><div class="pn"></div></div>
+<aside>Tujuh hal yang bisa membuat konten atau iklan ditolak, atau menimbulkan review buruk. Yang paling mendesak adalah klaim: semua kata di konten harus sesuai izin edar BPOM. Nama merek lain seperti La Mer cukup untuk diskusi internal, jangan masuk ke konten atau iklan.</aside>
+</section>
+<section id="div4" data-section="05 Checklist" class="dark divider" data-transition="fade">
+<p class="bignum rise" style="--i:0">05</p>
+<h1 class="rise" style="--i:1; width:1400px">Checklist dan langkah kerja</h1>
+<p class="lead rise" style="--i:2; width:1200px; margin-top:28px">Yang perlu siap sebelum launch, dan angka yang dicatat tiap minggu.</p>
+<aside>Bagian terakhir: sembilan langkah sebelum launch, lalu angka yang dicatat tiap minggu.</aside>
+</section>
+<section id="ck-prelaunch">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Checklist · Sebelum launch · Langkah 1–5</p>
+<h2 class="rise" style="--i:1">Yang perlu siap sebelum launch</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:5%">#</th><th style="width:37%">Langkah</th><th style="width:36%">Output</th><th style="width:22%">Kapan</th></tr>
+<tr><td>1</td><td><b>Pastikan izin edar BPOM keluar</b>, daftar klaim yang boleh dipakai</td><td>Daftar kata yang boleh dan tidak boleh di konten</td><td>Sebelum bikin konten</td></tr>
+<tr class="alt"><td>2</td><td><b>Tanya pabrik</b> soal rasa perih di Brightening Set</td><td>Jawaban tertulis: wajar atau tidak, dan kapan harus berhenti pakai</td><td>Minggu ini</td></tr>
+<tr><td>3</td><td><b>Rekrut 10–15 penguji baru</b> di luar keluarga</td><td>Foto hari 0, 14, 28 dan skor perih 1–5</td><td>4–6 minggu sebelum launch</td></tr>
+<tr class="alt"><td>4</td><td><b>Buat panduan pakai</b> satu halaman per set</td><td>PDF atau gambar untuk dikirim via WhatsApp</td><td>Sebelum kirim produk</td></tr>
+<tr><td>5</td><td><b>Minta izin tertulis penguji</b> (cukup lewat chat WhatsApp)</td><td>Screenshot persetujuan untuk foto dan cerita</td><td>Sebelum posting</td></tr>
+</table>
+</div>
+<div class="foot"><p class="ft">Langkah 1–5 berhubungan dengan izin dan bukti produk</p><div class="pn"></div></div>
+<aside>Lima langkah pertama soal izin dan bukti. Yang bisa dimulai minggu ini: tanya pabrik soal rasa perih. Izin BPOM menentukan kata apa saja yang boleh dipakai di konten.</aside>
+</section>
+<section id="ck-prelaunch2">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Checklist · Sebelum launch · Langkah 6–9</p>
+<h2 class="rise" style="--i:1">Yang perlu siap sebelum launch</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:5%">#</th><th style="width:37%">Langkah</th><th style="width:36%">Output</th><th style="width:22%">Kapan</th></tr>
+<tr><td>6</td><td><b>Hitung margin bersih</b> per channel</td><td>Tabel: harga − modal − ongkir − paper bag − fee platform − komisi</td><td>Sebelum memilih channel</td></tr>
+<tr class="alt"><td>7</td><td><b>Tetapkan budget marketing</b> per bulan dan target balik modal</td><td>Satu angka batas per bulan</td><td>Sebelum launch</td></tr>
+<tr><td>8</td><td><b>Kirim produk</b> ke ipar, kakak, Christine, Yuline, Rinda</td><td>Cerita sebelum-sesudah</td><td>2–4 minggu sebelum launch</td></tr>
+<tr class="alt"><td>9</td><td><b>Rekam empat video</b> 15 detik</td><td>4 video siap posting</td><td>Sebelum launch</td></tr>
+</table>
+</div>
+<div class="foot"><p class="ft">Langkah 6–9 berhubungan dengan angka dan konten</p><div class="pn"></div></div>
+<aside>Empat langkah berikutnya soal angka dan konten. Langkah 6 dan 7 menentukan berapa banyak budget yang aman dipakai per bulan.</aside>
+</section>
+<section id="ck-bulan">
+<div class="head" style="margin-bottom:32px">
+<p class="eyebrow rise" style="--i:0">Checklist · Tiga bulan pertama</p>
+<h2 class="rise" style="--i:1">Angka yang dicatat tiap minggu</h2>
+</div>
+<div class="rise" style="--i:2">
+<table class="tbl" style="font-size:24px">
+<tr class="hd"><th style="width:30%">Yang dicatat</th><th style="width:36%">Patokan</th><th style="width:34%">Kenapa</th></tr>
+<tr><td>Set terjual per varian</td><td>Sekitar 50 set per varian per bulan</td><td>Target 150 set per varian dalam 3 bulan</td></tr>
+<tr class="alt"><td>Pembeli Glowing yang lanjut ke Brightening</td><td>Dicatat dulu, belum ada patokan</td><td>Menguji urutan Glowing lalu Brightening</td></tr>
+<tr><td>Pembeli yang beli lagi</td><td>Mulai terbaca di bulan 3, dievaluasi bulan 4–6</td><td>Tanda produk dipakai sampai habis</td></tr>
+<tr class="alt"><td>Asal pembeli</td><td>Teman, reseller, konten, atau iklan</td><td>Menentukan ke mana budget ditambah</td></tr>
+<tr><td>Keluhan perih atau tidak cocok</td><td>Dicatat per orang, ditindaklanjuti dalam 24 jam</td><td>Mencegah review buruk</td></tr>
+<tr class="alt"><td>Biaya marketing per set terjual</td><td>Dibandingkan dengan margin per set</td><td>Memastikan tiap penjualan tidak rugi</td></tr>
+</table>
+</div>
+<div class="foot"><p class="ft">Cukup di satu spreadsheet. Kolom: tanggal, nama pembeli, set, channel, asal pembeli, tanggal beli ulang, keluhan.</p><div class="pn"></div></div>
+<aside>Enam angka ini cukup dicatat tiap minggu di satu spreadsheet. Patokan 50 set per varian per bulan berasal dari target Ci. Yang baru: biaya marketing per set terjual, supaya kelihatan apakah tiap penjualan masih untung.</aside>
+</section>
+<section id="closing" class="dark divider">
+<svg class="drops fadein" style="--i:2" aria-label="Ilustrasi botol serum dan krim" width="416" height="560" viewBox="0 0 416 560"><rect x="40" y="120" width="140" height="400" rx="36" fill="#3A302C"/><rect x="78" y="60" width="64" height="70" rx="12" fill="#E2A88E"/><rect x="230" y="300" width="160" height="220" rx="40" fill="#E8C9B8"/><rect x="250" y="270" width="120" height="40" rx="12" fill="#A4553C"/><circle cx="110" cy="330" r="34" fill="#E2A88E" opacity="0.55"/></svg>
+<p class="eyebrow rise" style="--i:0">Penutup</p>
+<h1 class="rise" style="--i:1; width:1180px">Thank you,<br>Ci Yuty.</h1>
+<p class="lead rise" style="--i:2; width:1100px; margin-top:32px">Best wishes for the brand and the journey!</p>
+<p class="small rise" style="--i:3; width:1100px; margin-top:40px">Pertanyaan atau koreksi, silakan.</p>
+<p class="small rise" style="--i:4; width:1100px; margin-top:12px">Semua langkah di deck ini bisa dijalankan sendiri: WhatsApp, satu spreadsheet, dan video dari HP.</p>
+<aside>Terima kasih, Ci. Best wishes for the brand and the journey. Silakan kalau ada pertanyaan atau koreksi. Langkah yang bisa dimulai minggu ini: tanya pabrik soal rasa perih, dan cek status izin BPOM.</aside>
+</section>
+</div>
+</main>
+
+<nav class="controls" aria-label="Navigasi slide">
+<button class="ctl" data-act="prev" aria-label="Slide sebelumnya" title="Sebelumnya (←)"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+<div class="ctl-info"><span class="ctl-section"></span><span class="ctl-count"></span></div>
+<button class="ctl" data-act="next" aria-label="Slide berikutnya" title="Berikutnya (→)"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+<span class="ctl-sep"></span>
+<button class="ctl" data-act="menu" aria-label="Daftar slide" title="Daftar slide (M)"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<button class="ctl" data-act="notes" aria-label="Catatan pembicara" title="Catatan pembicara (N)"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z"/><path d="M9 11h6M9 15h6"/></svg></button>
+<button class="ctl" data-act="full" aria-label="Layar penuh" title="Layar penuh (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</nav>
+
+<aside class="drawer" aria-label="Daftar slide" hidden>
+<div class="drawer-head"><p>Daftar slide</p><button class="ctl" data-act="menu" aria-label="Tutup daftar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<ol class="drawer-list"></ol>
+</aside>
+
+<div class="notes" hidden><p class="notes-label">Catatan pembicara</p><p class="notes-text"></p></div>
+<p class="hint">← → untuk pindah slide · M daftar · N catatan · F layar penuh</p>
+
+<script>
+(() => {
+  const stage = document.querySelector('.stage');
+  const slides = [...stage.querySelectorAll(':scope > section')];
+  const total = slides.length;
+  const $ = (s, r = document) => r.querySelector(s);
+  const fill = $('.progress-fill'), countEl = $('.ctl-count'), sectEl = $('.ctl-section');
+  const drawer = $('.drawer'), list = $('.drawer-list'), notes = $('.notes'), notesText = $('.notes-text');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cur = -1;
+
+  // section name for each slide
+  let secName = 'Pembuka';
+  const secOf = slides.map(s => (secName = s.dataset.section || secName));
+
+  // page numbers
+  slides.forEach((s, i) => s.querySelectorAll('.pn').forEach(p => (p.textContent = String(i + 1).padStart(2, '0'))));
+
+  // titles + drawer
+  const titleOf = s => {
+    const h = s.querySelector('h1, h2');
+    return h ? h.textContent.replace(/\s+/g, ' ').trim() : s.id;
+  };
+  let lastSec = null;
+  slides.forEach((s, i) => {
+    if (secOf[i] !== lastSec) {
+      lastSec = secOf[i];
+      const g = document.createElement('li');
+      g.className = 'grp'; g.textContent = lastSec; list.appendChild(g);
+    }
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.innerHTML = `<span class="n">${i + 1}</span><span></span>`;
+    b.lastChild.textContent = titleOf(s);
+    b.addEventListener('click', () => { go(i); toggleDrawer(false); });
+    li.appendChild(b); list.appendChild(li);
+  });
+  const drawerBtns = [...list.querySelectorAll('button')];
+
+  // scale stage to window
+  function fit() {
+    const k = Math.min(innerWidth / 1920, innerHeight / 1080);
+    stage.style.transform = `translate(-50%, -50%) scale(${k})`;
+  }
+  addEventListener('resize', fit); fit();
+
+  // count-up for whole numbers
+  function countUp(s) {
+    if (reduce) return;
+    s.querySelectorAll('.big, .num').forEach(el => {
+      const t = el.dataset.final || el.textContent.trim();
+      if (!/^[1-9]\d{1,3}$/.test(t)) return;
+      el.dataset.final = t;
+      const end = +t, t0 = performance.now(), dur = 900;
+      const tick = now => {
+        const p = Math.min(1, (now - t0) / dur);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      el.textContent = '0';
+      setTimeout(() => requestAnimationFrame(tick), 250);
+    });
+  }
+
+  function go(i, push = true) {
+    i = Math.max(0, Math.min(total - 1, i));
+    if (i === cur) return;
+    const dir = i > cur ? 'fwd' : 'back';
+    if (cur >= 0) slides[cur].classList.remove('active', 'fwd', 'back');
+    const s = slides[i];
+    s.classList.remove('fwd', 'back');
+    void s.offsetWidth; // restart animations
+    s.classList.add('active', cur < 0 ? 'fwd' : dir);
+    cur = i;
+    fill.style.width = `${((i + 1) / total) * 100}%`;
+    countEl.textContent = `${i + 1} / ${total}`;
+    sectEl.textContent = secOf[i];
+    drawerBtns.forEach((b, j) => b.classList.toggle('cur', j === i));
+    const a = s.querySelector(':scope > aside');
+    notesText.textContent = a ? a.textContent.trim() : '';
+    if (push) history.replaceState(null, '', `#${i + 1}`);
+    countUp(s);
+    if (s.id === 'kr-simulasi') sim.update();
+  }
+  const next = () => go(cur + 1), prev = () => go(cur - 1);
+
+  function toggleDrawer(force) {
+    const open = force ?? drawer.hidden;
+    drawer.hidden = !open;
+    $('[data-act="menu"]').classList.toggle('on', open);
+    if (open) drawerBtns[cur]?.scrollIntoView({ block: 'center' });
+  }
+  function toggleNotes() {
+    notes.hidden = !notes.hidden;
+    $('[data-act="notes"]').classList.toggle('on', !notes.hidden);
+  }
+  function toggleFull() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen?.();
+  }
+
+  document.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => {
+    ({ prev, next, menu: () => toggleDrawer(), notes: toggleNotes, full: toggleFull })[b.dataset.act]();
+  }));
+
+  addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const t = e.target;
+    const typing = t.matches && t.matches('input, textarea, select');
+    const k = e.key;
+    if (!typing && (k === 'ArrowRight' || k === 'PageDown' || k === ' ')) { e.preventDefault(); next(); }
+    else if (!typing && (k === 'ArrowLeft' || k === 'PageUp')) { e.preventDefault(); prev(); }
+    else if (!typing && k === 'Home') go(0);
+    else if (!typing && k === 'End') go(total - 1);
+    else if (k === 'm' || k === 'M') toggleDrawer();
+    else if (k === 'n' || k === 'N') toggleNotes();
+    else if (k === 'f' || k === 'F') toggleFull();
+    else if (k === 'Escape') toggleDrawer(false);
+  });
+
+  // swipe
+  let sx = null, sy = null;
+  addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+  addEventListener('touchend', e => {
+    if (sx === null || e.target.closest('input, .drawer')) return;
+    const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) (dx < 0 ? next : prev)();
+    sx = null;
+  });
+
+  // show controls briefly on mouse move
+  let uiTimer;
+  addEventListener('mousemove', () => {
+    document.body.classList.add('show-ui');
+    clearTimeout(uiTimer);
+    uiTimer = setTimeout(() => document.body.classList.remove('show-ui'), 1800);
+  });
+
+  // ---------- checklist (saved in this browser) ----------
+  const KEY = 'ciyuty-checklist-v1';
+  let done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) {}
+  const ckSlides = ['ck-prelaunch', 'ck-prelaunch2'].map(id => document.getElementById(id)).filter(Boolean);
+  const allRows = [];
+  ckSlides.forEach(s => {
+    const tbl = s.querySelector('table');
+    tbl.classList.add('check-tbl');
+    const head = s.querySelector('.head');
+    const prog = document.createElement('p'); prog.className = 'ckprog';
+    const bar = document.createElement('div'); bar.className = 'ckbar'; bar.innerHTML = '<i></i>';
+    head.append(prog, bar);
+    tbl.querySelectorAll('tr:not(.hd)').forEach(tr => {
+      const n = tr.cells[0].textContent.trim();
+      tr.tabIndex = 0;
+      tr.setAttribute('role', 'checkbox');
+      tr.title = 'Klik untuk menandai selesai';
+      allRows.push({ tr, n });
+      const toggle = () => { done[n] = !done[n]; save(); paint(); };
+      tr.addEventListener('click', toggle);
+      tr.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); toggle(); } });
+    });
+  });
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (_) {} }
+  function paint() {
+    let c = 0;
+    allRows.forEach(({ tr, n }) => { const d = !!done[n]; tr.classList.toggle('done', d); tr.setAttribute('aria-checked', d); if (d) c++; });
+    ckSlides.forEach(s => {
+      s.querySelector('.ckprog').textContent = `${c} dari ${allRows.length} langkah selesai · klik baris untuk menandai`;
+      s.querySelector('.ckbar i').style.width = `${(c / allRows.length) * 100}%`;
+    });
+  }
+  paint();
+
+  // ---------- simulator ----------
+  const sim = (() => {
+    const root = document.getElementById('kr-simulasi');
+    if (!root) return { update() {} };
+    const inputs = [...root.querySelectorAll('input[type=range]')];
+    const defaults = Object.fromEntries(inputs.map(i => [i.dataset.k, i.value]));
+    const out = k => root.querySelector(`[data-out="${k}"]`);
+    const nf = new Intl.NumberFormat('id-ID', { maximumFractionDigits: 1 });
+    const jt = v => {
+      const a = Math.abs(v), sign = v < 0 ? '−' : '';
+      if (a >= 1e9) return `${sign}Rp${nf.format(a / 1e9)} M`;
+      if (a >= 1e6) return `${sign}Rp${nf.format(a / 1e6)} jt`;
+      if (a >= 1e3) return `${sign}Rp${nf.format(a / 1e3)} rb`;
+      return `${sign}Rp${nf.format(a)}`;
+    };
+    function update() {
+      const v = Object.fromEntries(inputs.map(i => [i.dataset.k, +i.value]));
+      const G = Math.min(v.g * 3, 300), B = Math.min(v.b * 3, 300);
+      const omzet = G * 800000 + B * 1200000;
+      const margin = G * 522000 + B * 855000;
+      const lain = (G + B) * v.c;
+      const hasil = margin - lain - v.m;
+      root.querySelector('[data-for="g"]').textContent = `${v.g} set`;
+      root.querySelector('[data-for="b"]').textContent = `${v.b} set`;
+      root.querySelector('[data-for="c"]').textContent = jt(v.c);
+      root.querySelector('[data-for="m"]').textContent = jt(v.m);
+      out('sets').textContent = `${G + B} set (${G} + ${B})`;
+      out('omzet').textContent = jt(omzet);
+      out('margin').textContent = jt(margin);
+      out('lain').textContent = lain ? '−' + jt(lain) : 'Rp0';
+      out('biaya').textContent = v.m ? '−' + jt(v.m) : 'Rp0';
+      const h = out('hasil');
+      h.textContent = (hasil > 0 ? '+' : '') + jt(hasil);
+      h.classList.toggle('neg', hasil < 0);
+      out('msg').textContent = hasil >= 0
+        ? 'Margin sudah menutup semua biaya 3 bulan.'
+        : `Masih kurang ${jt(-hasil)} untuk menutup biaya 3 bulan.`;
+      const inAmt = Math.max(0, margin - lain), outAmt = v.m, mx = Math.max(inAmt, outAmt, 1);
+      root.querySelector('[data-bar-in]').style.width = `${(inAmt / mx) * 600}px`;
+      root.querySelector('[data-bar-out]').style.width = `${(outAmt / mx) * 600}px`;
+      const stok = n => n === 0 ? 'belum bergerak' : `habis ±${Math.ceil(300 / n)} bulan`;
+      out('stok').textContent = `Stok 300 per varian: Glowing ${stok(v.g)}, Brightening ${stok(v.b)}.`;
+    }
+    inputs.forEach(i => i.addEventListener('input', update));
+    root.querySelector('.sim-reset').addEventListener('click', () => {
+      inputs.forEach(i => (i.value = defaults[i.dataset.k])); update();
+    });
+    update();
+    return { update };
+  })();
+
+  // image zoom
+  let zoomEl = null;
+  const closeZoom = () => { zoomEl?.remove(); zoomEl = null; };
+  document.querySelectorAll('[data-zoom]').forEach(img => img.addEventListener('click', () => {
+    zoomEl = document.createElement('div'); zoomEl.className = 'zoom';
+    const big = document.createElement('img'); big.src = img.src; big.alt = img.alt;
+    zoomEl.appendChild(big); zoomEl.addEventListener('click', closeZoom);
+    document.body.appendChild(zoomEl);
+  }));
+  addEventListener('keydown', e => { if (e.key === 'Escape') closeZoom(); }, true);
+
+  const start = parseInt(location.hash.slice(1), 10);
+  go(Number.isFinite(start) ? start - 1 : 0, false);
+  addEventListener('hashchange', () => {
+    const n = parseInt(location.hash.slice(1), 10);
+    if (Number.isFinite(n)) go(n - 1, false);
+  });
+})();
+
+</script>
+</body>
+</html>
